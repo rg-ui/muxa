@@ -1,0 +1,4599 @@
+[
+  {
+    "id": "MuxA009",
+    "slug": "muxa-ambition-chair-high-back",
+    "title": "Muxa Ambition Chair High Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 11400,
+    "price": 5700,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "115",
+      "depth": "55"
+    },
+    "rating": 4.9,
+    "reviewCount": 111,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA009",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5700,
+        "mrp": 11400,
+        "images": [
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/01-copy-of-ambition-executive-chair.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/02-copy-of-ambition-hb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/03-copy-of-ambition-hb-ergonomic-wfh-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/04-copy-of-ambition-office-chair-2.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/05-copy-of-ambition-office-chair-3.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/06-copy-of-ambition-office-chair.png"
+        ]
+      },
+      {
+        "sku": "MuxA010",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 7000,
+        "mrp": 14000,
+        "images": [
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/01-back-view-of-chair-e97aba5d.png",
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/02-front-view-of-chair-cbf8323a.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA015",
+    "slug": "muxa-aura-chair",
+    "title": "Muxa Aura Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 10200,
+    "price": 5100,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "99",
+      "depth": "55"
+    },
+    "rating": 4.6,
+    "reviewCount": 356,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA015",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5100,
+        "mrp": 10200,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB026",
+    "slug": "muxa-bravo-chair",
+    "title": "Muxa Bravo Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "FC",
+    "mrp": 19000,
+    "price": 9500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 284,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB026",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 9500,
+        "mrp": 19000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB027",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 16500,
+        "mrp": 33000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA013",
+    "slug": "muxa-fera-chair-high-back",
+    "title": "Muxa Fera Chair High Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 11700,
+    "price": 5850,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "115",
+      "depth": "55"
+    },
+    "rating": 4.5,
+    "reviewCount": 52,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA013",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5850,
+        "mrp": 11700,
+        "images": [
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/01-copy-of-ambition-executive-chair.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/02-copy-of-ambition-hb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/03-copy-of-ambition-hb-ergonomic-wfh-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/04-copy-of-ambition-office-chair-2.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/05-copy-of-ambition-office-chair-3.png",
+          "/images/chairs/ambition-high-back-ergonomic-chair-black/06-copy-of-ambition-office-chair.png"
+        ]
+      },
+      {
+        "sku": "MuxA014",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 7000,
+        "mrp": 14000,
+        "images": [
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/01-back-view-of-chair-e97aba5d.png",
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/02-front-view-of-chair-cbf8323a.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB009",
+    "slug": "muxa-flip-chair",
+    "title": "Muxa Flip Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MBTC",
+    "mrp": 8800,
+    "price": 4400,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "64",
+      "height": "126",
+      "depth": "60"
+    },
+    "rating": 4.6,
+    "reviewCount": 53,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB009",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 4400,
+        "mrp": 8800,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB010",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 4450,
+        "mrp": 8900,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB013",
+    "slug": "muxa-hector-chair",
+    "title": "Muxa Hector Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MBTC",
+    "mrp": 10000,
+    "price": 5000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "63",
+      "height": "119",
+      "depth": "62"
+    },
+    "rating": 4.6,
+    "reviewCount": 223,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB013",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5000,
+        "mrp": 10000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB014",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5250,
+        "mrp": 10500,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB025",
+    "slug": "muxa-prime-mb",
+    "title": "Muxa Prime MB",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "FC",
+    "mrp": 19000,
+    "price": 9500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.7,
+    "reviewCount": 109,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB025",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 9500,
+        "mrp": 19000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB005",
+    "slug": "muxa-raga-chair",
+    "title": "Muxa Raga Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "ND",
+    "mrp": 8000,
+    "price": 4000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "61",
+      "height": "103",
+      "depth": "52"
+    },
+    "rating": 4.9,
+    "reviewCount": 316,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB005",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 4000,
+        "mrp": 8000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB006",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 4500,
+        "mrp": 9000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB003",
+    "slug": "muxa-wave-2-chair",
+    "title": "Muxa Wave 2 Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "ND",
+    "mrp": 10000,
+    "price": 5000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.6,
+    "reviewCount": 258,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB003",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5000,
+        "mrp": 10000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB004",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5250,
+        "mrp": 10500,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB001",
+    "slug": "muxa-wave-chair",
+    "title": "Muxa Wave Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "ND",
+    "mrp": 10000,
+    "price": 5000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 114,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB001",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5000,
+        "mrp": 10000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB002",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5250,
+        "mrp": 10500,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB011",
+    "slug": "muxa-zeta-chair",
+    "title": "Muxa Zeta Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MBTC",
+    "mrp": 10500,
+    "price": 5250,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "121",
+      "depth": "60"
+    },
+    "rating": 4.8,
+    "reviewCount": 304,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB011",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5250,
+        "mrp": 10500,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "NB012",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5500,
+        "mrp": 11000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA007",
+    "slug": "muxa-ambition-chair-mid-back",
+    "title": "Muxa Ambition Chair Mid Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 10500,
+    "price": 5250,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "101",
+      "depth": "55"
+    },
+    "rating": 4.5,
+    "reviewCount": 312,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA007",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5250,
+        "mrp": 10500,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "MuxA008",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 6000,
+        "mrp": 12000,
+        "images": [
+          "/images/chairs/fera-mid-back-office-chair-grey/01-copy-of-copy-of-muxa-fern-black-chair-4.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/02-copy-of-muxa-fera-mb-back-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/03-copy-of-muxa-fera-mb-front-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/04-copy-of-muxa-fera-mb-front-right-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/05-copy-of-muxa-fera-mb-side-black-office-chair.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BD010",
+    "slug": "muxa-b-d-curve-chair",
+    "title": "Muxa B&D Curve Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "B&D",
+    "mrp": 19000,
+    "price": 9500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "60",
+      "height": "118",
+      "depth": "61"
+    },
+    "rating": 4.9,
+    "reviewCount": 151,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "BD010",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 9500,
+        "mrp": 19000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "BD011",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 9000,
+        "mrp": 18000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA017",
+    "slug": "muxa-davy-chair",
+    "title": "Muxa Davy Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 10000,
+    "price": 5000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.9,
+    "reviewCount": 226,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA017",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5000,
+        "mrp": 10000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA019",
+    "slug": "muxa-dove-chair",
+    "title": "Muxa Dove Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 14500,
+    "price": 7250,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "66",
+      "height": "120",
+      "depth": "59"
+    },
+    "rating": 4.5,
+    "reviewCount": 277,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA019",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 7250,
+        "mrp": 14500,
+        "images": [
+          "/images/chairs/dove-ergonomic-office-chair-black/01-copy-of-dove-black-ergonomic-chair-by-muxa.png",
+          "/images/chairs/dove-ergonomic-office-chair-black/02-copy-of-dove-black-ergonomic-chair-by-muxa.png",
+          "/images/chairs/dove-ergonomic-office-chair-black/03-copy-of-dove-black-ergonomic-chair-grey.png",
+          "/images/chairs/dove-ergonomic-office-chair-black/04-copy-of-dove-black-ergonomic-work-from-home-office-chair.png",
+          "/images/chairs/dove-ergonomic-office-chair-black/05-copy-of-dove-black-meeting-conference-chair-muxa.png"
+        ]
+      },
+      {
+        "sku": "MuxA020",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 8750,
+        "mrp": 17500,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB018",
+    "slug": "muxa-enova-chair",
+    "title": "Muxa Enova Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "PRISCA",
+    "mrp": 56000,
+    "price": 28000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "67",
+      "height": "124",
+      "depth": "62"
+    },
+    "rating": 4.5,
+    "reviewCount": 332,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB018",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 28000,
+        "mrp": 56000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA011",
+    "slug": "muxa-fera-chair-mid-back",
+    "title": "Muxa Fera Chair Mid Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 10800,
+    "price": 5400,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "100",
+      "depth": "55"
+    },
+    "rating": 4.6,
+    "reviewCount": 291,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA011",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 5400,
+        "mrp": 10800,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "MuxA012",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 6000,
+        "mrp": 12000,
+        "images": [
+          "/images/chairs/fera-mid-back-office-chair-grey/01-copy-of-copy-of-muxa-fern-black-chair-4.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/02-copy-of-muxa-fera-mb-back-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/03-copy-of-muxa-fera-mb-front-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/04-copy-of-muxa-fera-mb-front-right-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/05-copy-of-muxa-fera-mb-side-black-office-chair.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA003",
+    "slug": "muxa-jainy-chair-mid-back",
+    "title": "Muxa Jainy Chair Mid Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 9000,
+    "price": 4500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "57",
+      "height": "95",
+      "depth": "54"
+    },
+    "rating": 4.8,
+    "reviewCount": 349,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA003",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 4500,
+        "mrp": 9000,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "MuxA004",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5200,
+        "mrp": 10400,
+        "images": [
+          "/images/chairs/fera-mid-back-office-chair-grey/01-copy-of-copy-of-muxa-fern-black-chair-4.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/02-copy-of-muxa-fera-mb-back-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/03-copy-of-muxa-fera-mb-front-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/04-copy-of-muxa-fera-mb-front-right-black-office-chair.png",
+          "/images/chairs/fera-mid-back-office-chair-grey/05-copy-of-muxa-fera-mb-side-black-office-chair.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB024",
+    "slug": "muxa-zenith-chair",
+    "title": "Muxa Zenith Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "FC",
+    "mrp": 17000,
+    "price": 8500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 59,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB024",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 8500,
+        "mrp": 17000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA005",
+    "slug": "muxa-jainy-chair-high-back",
+    "title": "Muxa Jainy Chair High Back",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 9900,
+    "price": 4950,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "57",
+      "height": "115",
+      "depth": "54"
+    },
+    "rating": 4.9,
+    "reviewCount": 218,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA005",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 4950,
+        "mrp": 9900,
+        "images": [
+          "/images/chairs/jainy-ergonomic-chair-high-back-black/01-copy-of-muxa-jainy-hb-black-office-chair-socialmedia-3.png",
+          "/images/chairs/jainy-ergonomic-chair-high-back-black/02-copy-of-jainy-hb-muxa-chair.jpg",
+          "/images/chairs/jainy-ergonomic-chair-high-back-black/03-copy-of-jainy-hb-office-chair.jpg",
+          "/images/chairs/jainy-ergonomic-chair-high-back-black/04-copy-of-jainy-high-back-black.jpg"
+        ]
+      },
+      {
+        "sku": "MuxA006",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 6200,
+        "mrp": 12400,
+        "images": [
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/01-back-view-of-chair-e97aba5d.png",
+          "/images/chairs/jainy-ergonomic-high-back-chair-grey/02-front-view-of-chair-cbf8323a.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA001",
+    "slug": "muxa-jainy-visitor-chair",
+    "title": "Muxa Jainy Visitor Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 8700,
+    "price": 4350,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "57",
+      "height": "99",
+      "depth": "54"
+    },
+    "rating": 4.8,
+    "reviewCount": 155,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA001",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 4350,
+        "mrp": 8700,
+        "images": [
+          "/images/chairs/jainy-visitor-grey/01-copy-of-front-view-image-same-background-9fb504b3.png",
+          "/images/chairs/jainy-visitor-grey/02-copy-of-jainy-v-grey-chair.jpg",
+          "/images/chairs/jainy-visitor-grey/03-copy-of-jainy-v-visitor-chair.jpg",
+          "/images/chairs/jainy-visitor-grey/04-copy-of-jainy-visitor.jpg"
+        ]
+      },
+      {
+        "sku": "MuxA002",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3800,
+        "mrp": 7600,
+        "images": [
+          "/images/chairs/jainy-visitor-black/01-copy-of-jainy-v-chair-black.jpg",
+          "/images/chairs/jainy-visitor-black/02-copy-of-jainy-v-witing-area-chair.jpg",
+          "/images/chairs/jainy-visitor-black/03-copy-of-jainy-visitor-chair.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB019",
+    "slug": "muxa-mickey-hb-chair",
+    "title": "Muxa Mickey HB Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "FC",
+    "mrp": 15000,
+    "price": 7500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "66",
+      "height": "122",
+      "depth": "59"
+    },
+    "rating": 4.8,
+    "reviewCount": 69,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB019",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 7500,
+        "mrp": 15000,
+        "images": [
+          "/images/chairs/fera-ergonomic-highback-chair-black/01-copy-of-copy-of-muxa-fern-hd-black-chair-4.png",
+          "/images/chairs/fera-ergonomic-highback-chair-black/02-copy-of-fera-1.jpg",
+          "/images/chairs/fera-ergonomic-highback-chair-black/03-copy-of-fera-hb-black-muxa-chairs.png",
+          "/images/chairs/fera-ergonomic-highback-chair-black/04-copy-of-fera.jpg"
+        ]
+      },
+      {
+        "sku": "NB020",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 8000,
+        "mrp": 16000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA018",
+    "slug": "muxa-dazzy-pro-chair",
+    "title": "Muxa Dazzy PRO Chair",
+    "collection": "Ergonomic Office Chairs",
+    "sourceCategory": "MUXA",
+    "mrp": 10000,
+    "price": 5000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.6,
+    "reviewCount": 128,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA018",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 5000,
+        "mrp": 10000,
+        "images": [
+          "/images/chairs/dazzy-pro-office-chair-black/01-copy-of-dazzy-pro-executive-office-chair-by-muxa.jpg",
+          "/images/chairs/dazzy-pro-office-chair-black/02-copy-of-muxa-dazzy-black-ergonomic-director-chair.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB015",
+    "slug": "muxa-veyron-2-0-black-chair",
+    "title": "Muxa Veyron 2.0 Black Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "PRISCA",
+    "mrp": 120000,
+    "price": 60000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "71",
+      "height": "117",
+      "depth": "68"
+    },
+    "rating": 4.9,
+    "reviewCount": 378,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB015",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 60000,
+        "mrp": 120000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA025",
+    "slug": "muxa-emperor-mid-back-leatherette-chair",
+    "title": "Muxa Emperor Mid Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 43500,
+    "price": 21750,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "110",
+      "depth": "62"
+    },
+    "rating": 4.5,
+    "reviewCount": 87,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA025",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 21750,
+        "mrp": 43500,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA026",
+    "slug": "muxa-marvel-mid-back-leatherette-chair",
+    "title": "Muxa Marvel Mid Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 36000,
+    "price": 18000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "102",
+      "depth": "62"
+    },
+    "rating": 4.9,
+    "reviewCount": 358,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA026",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 18000,
+        "mrp": 36000,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA023",
+    "slug": "muxa-sleek-mid-back-leatherette-chair",
+    "title": "Muxa Sleek Mid Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 14000,
+    "price": 7000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 159,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA023",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 7000,
+        "mrp": 14000,
+        "images": [
+          "/images/chairs/ambition-mid-back-office-chair-black/01-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/02-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/03-copy-of-ambition-mb-ergonomic-office-chair-by-muxa-black-chair-1.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/04-copy-of-ambition-mb-executive-office-chair-by-muxa.png",
+          "/images/chairs/ambition-mid-back-office-chair-black/05-copy-of-ambition-mb-executive-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "NB016",
+    "slug": "muxa-veyron-2-0-grey-chair",
+    "title": "Muxa Veyron 2.0 Grey Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "PRISCA",
+    "mrp": 120000,
+    "price": 60000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "71",
+      "height": "117",
+      "depth": "68"
+    },
+    "rating": 4.6,
+    "reviewCount": 331,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "NB016",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 60000,
+        "mrp": 120000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "BD013",
+    "slug": "muxa-b-d-robot-pro-chair",
+    "title": "Muxa B&D Robot PRO Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "B&D",
+    "mrp": 199980,
+    "price": 99990,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "69",
+      "height": "120",
+      "depth": "68"
+    },
+    "rating": 4.7,
+    "reviewCount": 374,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "BD013",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 99990,
+        "mrp": 199980,
+        "images": [
+          "/images/chairs/dazzy-pro-office-chair-black/01-copy-of-dazzy-pro-executive-office-chair-by-muxa.jpg",
+          "/images/chairs/dazzy-pro-office-chair-black/02-copy-of-muxa-dazzy-black-ergonomic-director-chair.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA028",
+    "slug": "muxa-camry-i-high-back-leatherette-chair",
+    "title": "Muxa Camry I High Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 52000,
+    "price": 26000,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.6,
+    "reviewCount": 298,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA028",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 26000,
+        "mrp": 52000,
+        "images": [
+          "/images/chairs/camry-i-high-back-leatherette-chair/01-new-catlouge-original-24-png-3f79af6f.png",
+          "/images/chairs/camry-i-high-back-leatherette-chair/02-new-catlouge-original-24-png-e7feb84d.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA024",
+    "slug": "muxa-emperor-high-back-leatherette-chair",
+    "title": "Muxa Emperor High Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 44500,
+    "price": 22250,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "130",
+      "depth": "62"
+    },
+    "rating": 4.5,
+    "reviewCount": 327,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA024",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 22250,
+        "mrp": 44500,
+        "images": [
+          "/images/chairs/camry-i-high-back-leatherette-chair/01-new-catlouge-original-24-png-3f79af6f.png",
+          "/images/chairs/camry-i-high-back-leatherette-chair/02-new-catlouge-original-24-png-e7feb84d.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA027",
+    "slug": "muxa-marvel-high-back-leatherette-chair",
+    "title": "Muxa Marvel High Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 37000,
+    "price": 18500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "65",
+      "height": "115",
+      "depth": "62"
+    },
+    "rating": 4.9,
+    "reviewCount": 83,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA027",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 18500,
+        "mrp": 37000,
+        "images": [
+          "/images/chairs/camry-i-high-back-leatherette-chair/01-new-catlouge-original-24-png-3f79af6f.png",
+          "/images/chairs/camry-i-high-back-leatherette-chair/02-new-catlouge-original-24-png-e7feb84d.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA022",
+    "slug": "muxa-sleek-high-back-leatherette-chair",
+    "title": "Muxa Sleek High Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 14500,
+    "price": 7250,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.9,
+    "reviewCount": 151,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA022",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 7250,
+        "mrp": 14500,
+        "images": [
+          "/images/chairs/camry-i-high-back-leatherette-chair/01-new-catlouge-original-24-png-3f79af6f.png",
+          "/images/chairs/camry-i-high-back-leatherette-chair/02-new-catlouge-original-24-png-e7feb84d.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "MuxA029",
+    "slug": "muxa-camry-i-mid-back-leatherette-chair",
+    "title": "Muxa Camry I Mid Back Leatherette Chair",
+    "collection": "Executive & Leatherette",
+    "sourceCategory": "MUXA",
+    "mrp": 51000,
+    "price": 25500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "72",
+      "height": "106",
+      "depth": "70"
+    },
+    "rating": 4.5,
+    "reviewCount": 132,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "MuxA029",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 25500,
+        "mrp": 51000,
+        "images": [
+          "/images/chairs/camry-i-mid-back-leatherette-chair/01-new-catlouge-original-24-png-2f8ff59b-1.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE025-BLK",
+    "slug": "muxa-i-aqua-smart-chair",
+    "title": "Muxa I-Aqua Smart Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7950,
+    "price": 3975,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "54.5",
+      "height": "83",
+      "depth": "55"
+    },
+    "rating": 4.7,
+    "reviewCount": 290,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE025-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3975,
+        "mrp": 7950,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE025-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3975,
+        "mrp": 7950,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE025-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 3975,
+        "mrp": 7950,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE026-BLK",
+    "slug": "muxa-i-breach-chair",
+    "title": "Muxa I-Breach Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 5850,
+    "price": 2925,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "41",
+      "height": "78",
+      "depth": "43"
+    },
+    "rating": 4.6,
+    "reviewCount": 333,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE026-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2925,
+        "mrp": 5850,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE026-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 2925,
+        "mrp": 5850,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE026-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 2925,
+        "mrp": 5850,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE041-BLK",
+    "slug": "muxa-icasper-chair",
+    "title": "Muxa Icasper Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 2450,
+    "price": 1225,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.5,
+    "reviewCount": 52,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE041-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1225,
+        "mrp": 2450,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE041-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1225,
+        "mrp": 2450,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE027-BLK",
+    "slug": "muxa-ikon-smart-chair",
+    "title": "Muxa Ikon Smart Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 6150,
+    "price": 3075,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "56",
+      "height": "81",
+      "depth": "60"
+    },
+    "rating": 4.7,
+    "reviewCount": 119,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE027-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3075,
+        "mrp": 6150,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE027-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3075,
+        "mrp": 6150,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE027-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 3075,
+        "mrp": 6150,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE019-BLK",
+    "slug": "muxa-popeye-metal-leg-chair",
+    "title": "Muxa Popeye (Metal Leg) Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 8740,
+    "price": 4370,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "56",
+      "height": "77",
+      "depth": "54"
+    },
+    "rating": 4.5,
+    "reviewCount": 187,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE019-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 4370,
+        "mrp": 8740,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE019-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 4370,
+        "mrp": 8740,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE036-BLK",
+    "slug": "muxa-ruby-chair",
+    "title": "Muxa Ruby Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 2950,
+    "price": 1475,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.5,
+    "reviewCount": 112,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE036-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1475,
+        "mrp": 2950,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE036-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1475,
+        "mrp": 2950,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE036-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1475,
+        "mrp": 2950,
+        "images": [
+          "/images/chairs/ruby-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE036-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1475,
+        "mrp": 2950,
+        "images": [
+          "/images/chairs/ruby-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE036-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1475,
+        "mrp": 2950,
+        "images": [
+          "/images/chairs/ruby-cafe-chair-red.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE013-BLK",
+    "slug": "muxa-simpson-metal-leg-with-cushion-chair",
+    "title": "Muxa Simpson Metal Leg (With Cushion) Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7380,
+    "price": 3690,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "48",
+      "height": "84",
+      "depth": "52"
+    },
+    "rating": 4.7,
+    "reviewCount": 359,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE013-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3690,
+        "mrp": 7380,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE013-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3690,
+        "mrp": 7380,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE024-BLK",
+    "slug": "muxa-wave-smart-chair",
+    "title": "Muxa Wave Smart Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 5250,
+    "price": 2625,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "54",
+      "height": "76",
+      "depth": "43"
+    },
+    "rating": 4.9,
+    "reviewCount": 376,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE024-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2625,
+        "mrp": 5250,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE024-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 2625,
+        "mrp": 5250,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE012-BLK",
+    "slug": "muxa-winnie-chair-with-arm",
+    "title": "Muxa Winnie Chair With Arm",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 4200,
+    "price": 2100,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "54",
+      "height": "81",
+      "depth": "54"
+    },
+    "rating": 4.9,
+    "reviewCount": 208,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE012-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE012-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE011-BLK",
+    "slug": "muxa-winnie-chair-with-out-arm",
+    "title": "Muxa Winnie Chair With Out Arm",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3950,
+    "price": 1975,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "81",
+      "depth": "54"
+    },
+    "rating": 4.8,
+    "reviewCount": 65,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE011-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1975,
+        "mrp": 3950,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE011-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 1975,
+        "mrp": 3950,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE039-BLU-GRY",
+    "slug": "muxa-rivera-chair-blue",
+    "title": "Muxa Rivera Chair Blue +",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3250,
+    "price": 1625,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.7,
+    "reviewCount": 284,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE039-BLU-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE039-GRY-BLU",
+    "slug": "muxa-rivera-chair-grey",
+    "title": "Muxa Rivera Chair Grey +",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3250,
+    "price": 1625,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.7,
+    "reviewCount": 110,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE039-GRY-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE021-GREY",
+    "slug": "muxa-wow-chair",
+    "title": "Muxa Wow Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 11400,
+    "price": 5700,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "58",
+      "height": "87",
+      "depth": "54"
+    },
+    "rating": 4.7,
+    "reviewCount": 119,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE021-GREY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 5700,
+        "mrp": 11400,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE021-BEIGE",
+        "colorName": "Beige",
+        "colorHex": "#D6C7B2",
+        "price": 5700,
+        "mrp": 11400,
+        "images": [
+          "/images/chairs/wow-metal-cafe-chair-beuge.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE004-WHT",
+    "slug": "muxa-bliss-chair",
+    "title": "Muxa Bliss Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3000,
+    "price": 1500,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "47",
+      "height": "78",
+      "depth": "45"
+    },
+    "rating": 4.5,
+    "reviewCount": 77,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE004-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE004-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE004-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE004-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE004-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE004-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE004-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE004-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1500,
+        "mrp": 3000,
+        "images": [
+          "/images/chairs/bliss-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE005-WHT",
+    "slug": "muxa-casper-chair",
+    "title": "Muxa Casper Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 2850,
+    "price": 1425,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "80",
+      "depth": "52"
+    },
+    "rating": 4.9,
+    "reviewCount": 61,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE005-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE005-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE005-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE005-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE005-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE005-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE005-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE005-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/casper-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE001-WHT",
+    "slug": "muxa-charlie-chair",
+    "title": "Muxa Charlie Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3200,
+    "price": 1600,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "54",
+      "height": "80",
+      "depth": "49"
+    },
+    "rating": 4.7,
+    "reviewCount": 229,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE001-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE001-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE001-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-mildorange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-grassgreen.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-GINGER",
+        "colorName": "Ginger",
+        "colorHex": "#C26D3D",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-ginger.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-GRASSGREEN",
+        "colorName": "Grass Green",
+        "colorHex": "#4D7C0F",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-grassgreen.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-ICEBLUE",
+        "colorName": "Ice Blue",
+        "colorHex": "#7DD3FC",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-icebluejpeg.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE001-TEALBLUE",
+        "colorName": "Teal Blue",
+        "colorHex": "#0D9488",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-tealblue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE001-MILDORANGE",
+        "colorName": "Mild Orange",
+        "colorHex": "#FB923C",
+        "price": 1600,
+        "mrp": 3200,
+        "images": [
+          "/images/chairs/charlie-cafe-chair-mildorange.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE028-WHT",
+    "slug": "muxa-cozy-chair",
+    "title": "Muxa Cozy Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7650,
+    "price": 3825,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "48",
+      "height": "97",
+      "depth": "48"
+    },
+    "rating": 4.8,
+    "reviewCount": 310,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE028-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE028-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE028-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE028-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE028-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE028-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE028-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE028-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 3825,
+        "mrp": 7650,
+        "images": [
+          "/images/chairs/cozy-bar-stool-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE029-WHT",
+    "slug": "muxa-cube-chair",
+    "title": "Muxa Cube Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 5100,
+    "price": 2550,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "57",
+      "height": "75",
+      "depth": "56"
+    },
+    "rating": 4.5,
+    "reviewCount": 92,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE029-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/cube-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE029-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE029-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE029-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/cube-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE029-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE029-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/cube-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE029-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/cube-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE029-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 2550,
+        "mrp": 5100,
+        "images": [
+          "/images/chairs/cube-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE002-WHT",
+    "slug": "muxa-daffy-chair",
+    "title": "Muxa Daffy Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3700,
+    "price": 1850,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "74",
+      "depth": "58"
+    },
+    "rating": 4.6,
+    "reviewCount": 161,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE002-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1850,
+        "mrp": 3700,
+        "images": [
+          "/images/chairs/daffy-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE002-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1850,
+        "mrp": 3700,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE002-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1850,
+        "mrp": 3700,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE002-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1850,
+        "mrp": 3700,
+        "images": [
+          "/images/chairs/daffy-cafe-chair-red.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE002-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1850,
+        "mrp": 3700,
+        "images": [
+          "/images/chairs/daffy-cafe-chair-black.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE030-WHT",
+    "slug": "muxa-delta-chair",
+    "title": "Muxa Delta Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7050,
+    "price": 3525,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "58",
+      "height": "76",
+      "depth": "51"
+    },
+    "rating": 4.7,
+    "reviewCount": 165,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE030-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/delta-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE030-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE030-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE030-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/delta-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE030-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/delta-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE030-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3525,
+        "mrp": 7050,
+        "images": [
+          "/images/chairs/delta-cafe-chair-orange.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE007-WHT",
+    "slug": "muxa-dennis-chair",
+    "title": "Muxa Dennis Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7560,
+    "price": 3780,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 190,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE007-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE007-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE007-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE007-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE007-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-blue.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE007-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE007-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE007-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 3780,
+        "mrp": 7560,
+        "images": [
+          "/images/chairs/dennis-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE033",
+    "slug": "muxa-elara-wooden-chair",
+    "title": "Muxa Elara Wooden Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 13500,
+    "price": 6750,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "57",
+      "height": "77",
+      "depth": "60"
+    },
+    "rating": 4.8,
+    "reviewCount": 205,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE033",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 6750,
+        "mrp": 13500,
+        "images": [
+          "/images/chairs/elara-wooden-lounge-chair.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE008-WHT",
+    "slug": "muxa-fred-chair",
+    "title": "Muxa Fred Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3600,
+    "price": 1800,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "55",
+      "height": "79",
+      "depth": "50"
+    },
+    "rating": 4.6,
+    "reviewCount": 156,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE008-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE008-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE008-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE008-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE008-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE008-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE008-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE008-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/fred-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE009-WHT",
+    "slug": "muxa-garfield-chair",
+    "title": "Muxa Garfield Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3400,
+    "price": 1700,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "44",
+      "height": "84",
+      "depth": "44"
+    },
+    "rating": 4.9,
+    "reviewCount": 361,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE009-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE009-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE009-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE009-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE009-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE009-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE009-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE009-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/garfield-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE010-WHT",
+    "slug": "muxa-jerry-chair",
+    "title": "Muxa Jerry Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 4400,
+    "price": 2200,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "41",
+      "height": "76",
+      "depth": "46"
+    },
+    "rating": 4.8,
+    "reviewCount": 165,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE010-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE010-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE010-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE010-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE010-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE010-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE010-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE010-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 2200,
+        "mrp": 4400,
+        "images": [
+          "/images/chairs/jerry-cafe-chair-black.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE038-WHT",
+    "slug": "muxa-merry-chair",
+    "title": "Muxa Merry Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3300,
+    "price": 1650,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.6,
+    "reviewCount": 143,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE038-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1650,
+        "mrp": 3300,
+        "images": [
+          "/images/chairs/merry-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE038-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1650,
+        "mrp": 3300,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE038-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1650,
+        "mrp": 3300,
+        "images": [
+          "/images/chairs/merry-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE038-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1650,
+        "mrp": 3300,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE022-WHT",
+    "slug": "muxa-neon-chair",
+    "title": "Muxa Neon Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 6300,
+    "price": 3150,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "76",
+      "depth": "48"
+    },
+    "rating": 4.7,
+    "reviewCount": 135,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE022-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE022-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE022-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE022-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE022-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE022-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-red.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE022-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE022-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 3150,
+        "mrp": 6300,
+        "images": [
+          "/images/chairs/neon-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE031",
+    "slug": "muxa-oakly-wooden-chair",
+    "title": "Muxa Oakly Wooden Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 12600,
+    "price": 6300,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "53",
+      "height": "81",
+      "depth": "53"
+    },
+    "rating": 4.6,
+    "reviewCount": 208,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE031",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 6300,
+        "mrp": 12600,
+        "images": [
+          "/images/chairs/oakly-wooden-lounge-chair.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE006-WHT",
+    "slug": "muxa-olive-chair",
+    "title": "Muxa Olive Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3250,
+    "price": 1625,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "44",
+      "height": "77",
+      "depth": "44"
+    },
+    "rating": 4.6,
+    "reviewCount": 286,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE006-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/olive-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE006-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE006-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE006-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/olive-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE006-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/delta-cafe-chair-olive-green.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE006-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/olive-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE006-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/olive-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE006-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1625,
+        "mrp": 3250,
+        "images": [
+          "/images/chairs/delta-cafe-chair-olive-green.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE017-WHT",
+    "slug": "muxa-orco-chair",
+    "title": "Muxa Orco Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3400,
+    "price": 1700,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "44",
+      "height": "84",
+      "depth": "44"
+    },
+    "rating": 4.5,
+    "reviewCount": 267,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE017-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE017-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE017-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE017-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE017-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE017-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE017-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE017-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1700,
+        "mrp": 3400,
+        "images": [
+          "/images/chairs/orco-cafe-chair-black.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE003-WHT",
+    "slug": "muxa-panther-chair",
+    "title": "Muxa Panther Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3600,
+    "price": 1800,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "44",
+      "height": "85",
+      "depth": "38"
+    },
+    "rating": 4.7,
+    "reviewCount": 209,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE003-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-white.jpg"
+        ]
+      },
+      {
+        "sku": "CAFE003-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE003-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE003-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE003-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE003-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE003-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE003-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/panther-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE018-WHT",
+    "slug": "muxa-popeye-chair",
+    "title": "Muxa Popeye Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 4200,
+    "price": 2100,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "56",
+      "height": "77",
+      "depth": "54"
+    },
+    "rating": 4.9,
+    "reviewCount": 313,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE018-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE018-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE018-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE018-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE018-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE018-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE018-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE018-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 2100,
+        "mrp": 4200,
+        "images": [
+          "/images/chairs/popeye-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE020-WHT",
+    "slug": "muxa-simpson-chair",
+    "title": "Muxa Simpson Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3350,
+    "price": 1675,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "48",
+      "height": "84",
+      "depth": "52"
+    },
+    "rating": 4.5,
+    "reviewCount": 242,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE020-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE020-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE020-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE020-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE020-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE020-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE020-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE020-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1675,
+        "mrp": 3350,
+        "images": [
+          "/images/chairs/simpson-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE032",
+    "slug": "muxa-sitro-wooden-chair",
+    "title": "Muxa Sitro Wooden Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 23400,
+    "price": 11700,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "70",
+      "height": "93",
+      "depth": "74"
+    },
+    "rating": 4.7,
+    "reviewCount": 89,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE032",
+        "colorName": "Classic",
+        "colorHex": "#232323",
+        "price": 11700,
+        "mrp": 23400,
+        "images": [
+          "/images/chairs/sitro-wooden-louge-chair.jpg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE037-WHT",
+    "slug": "muxa-stylux-chair",
+    "title": "Muxa Stylux Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 3600,
+    "price": 1800,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.5,
+    "reviewCount": 157,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE037-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/stylux-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE037-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE037-BRWN",
+        "colorName": "Brown",
+        "colorHex": "#78350F",
+        "price": 1800,
+        "mrp": 3600,
+        "images": [
+          "/images/chairs/emperor-midback-leatherette-chair-brown/01-copy-of-emperor-executive-ergonomic-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/02-copy-of-emperor-office-chair-by-muxa.jpg",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/03-copy-of-emperor-office-chair-muxa.png",
+          "/images/chairs/emperor-midback-leatherette-chair-brown/04-copy-of-emperor-proffesional-chair-muxa.png"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE014-WHT",
+    "slug": "muxa-tantra-chair",
+    "title": "Muxa Tantra Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 2850,
+    "price": 1425,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "80",
+      "depth": "52"
+    },
+    "rating": 4.5,
+    "reviewCount": 97,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE014-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE014-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE014-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE014-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE014-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE014-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE014-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE014-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tantra-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE015-WHT",
+    "slug": "muxa-tatva-chair",
+    "title": "Muxa Tatva Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 2850,
+    "price": 1425,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "80",
+      "depth": "52"
+    },
+    "rating": 4.7,
+    "reviewCount": 294,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE015-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE015-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE015-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE015-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE015-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE015-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE015-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE015-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 1425,
+        "mrp": 2850,
+        "images": [
+          "/images/chairs/tatva-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE016-WHT",
+    "slug": "muxa-tom-chair",
+    "title": "Muxa Tom Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7800,
+    "price": 3900,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "41",
+      "height": "100",
+      "depth": "46"
+    },
+    "rating": 4.5,
+    "reviewCount": 127,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE016-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE016-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE016-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE016-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE016-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-blue.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE016-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE016-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE016-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 3900,
+        "mrp": 7800,
+        "images": [
+          "/images/chairs/tom-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE023-WHT",
+    "slug": "muxa-turret-chair",
+    "title": "Muxa Turret Chair",
+    "collection": "Cafe & Dining Chairs",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 7350,
+    "price": 3675,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "42",
+      "height": "85",
+      "depth": "45"
+    },
+    "rating": 4.6,
+    "reviewCount": 263,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE023-WHT",
+        "colorName": "White",
+        "colorHex": "#F4F4F2",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-white.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE023-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE023-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE023-YLW",
+        "colorName": "Yellow",
+        "colorHex": "#EAB308",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-yellow.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE023-BLU",
+        "colorName": "Blue",
+        "colorHex": "#2563EB",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-black.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE023-RED",
+        "colorName": "Red",
+        "colorHex": "#DC2626",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-red.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE023-ORG",
+        "colorName": "Orange",
+        "colorHex": "#EA580C",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-orange.jpeg"
+        ]
+      },
+      {
+        "sku": "CAFE023-GRN",
+        "colorName": "Green",
+        "colorHex": "#16A34A",
+        "price": 3675,
+        "mrp": 7350,
+        "images": [
+          "/images/chairs/turret-cafe-chair-green.jpeg"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "CAFE040-BLK",
+    "slug": "muxa-bagha-stool",
+    "title": "Muxa Bagha Stool",
+    "collection": "Bar Stools & Lounge",
+    "sourceCategory": "CAFE CHAIR",
+    "mrp": 1800,
+    "price": 900,
+    "discountPercent": 50,
+    "dimensions": {
+      "width": "62",
+      "height": "115",
+      "depth": "58"
+    },
+    "rating": 4.8,
+    "reviewCount": 209,
+    "inStock": true,
+    "variants": [
+      {
+        "sku": "CAFE040-BLK",
+        "colorName": "Black",
+        "colorHex": "#1A1A1A",
+        "price": 900,
+        "mrp": 1800,
+        "images": [
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/01-copy-of-aura-ergonomic-home-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/02-copy-of-aura-ergonomic-office-cabin-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/03-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/04-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/05-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png",
+          "/images/chairs/aura-ergonomic-midback-office-chair-black/06-copy-of-aura-ergonomic-workstation-office-chair-by-muxa.png"
+        ]
+      },
+      {
+        "sku": "CAFE040-GRY",
+        "colorName": "Grey",
+        "colorHex": "#7A7E85",
+        "price": 900,
+        "mrp": 1800,
+        "images": [
+          "/images/chairs/davy-ergonomic-midback-chair-grey/01-copy-of-davy-conference-room-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/02-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/03-copy-of-davy-ergonomic-office-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/04-copy-of-davy-studyroom-chair-by-muxa.png",
+          "/images/chairs/davy-ergonomic-midback-chair-grey/05-copy-of-davy-work-from-home-chair-by-muxa.png"
+        ]
+      }
+    ]
+  }
+]

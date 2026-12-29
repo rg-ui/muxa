@@ -2,25 +2,36 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #232323;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-montserrat), "Montserrat", Arial, sans-serif;
+  --font-display: var(--font-space-grotesk), "Space Grotesk", "Montserrat", sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #ffffff;
+  color: #232323;
+  font-family: var(--font-montserrat), "Montserrat", Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--font-space-grotesk), "Space Grotesk", "Montserrat", sans-serif;
+}
+
+.buy-now-glow {
+  background: linear-gradient(90deg, #6320ee 0%, #0d9488 100%);
+  box-shadow: 0 0 22px rgba(99, 32, 238, 0.45);
+}
+
+.buy-now-glow:hover {
+  box-shadow: 0 0 30px rgba(13, 148, 136, 0.65);
 }
